@@ -1,3 +1,5 @@
+# IGNORARE PER FAVORE, NON SO ANCORA COME STRUTTURARE LA DOCUMENTAZIONE. QUESTA E' UNA BOZZA
+
 In questa wiki vengono descritte brevemente le funzionalità per lo staff
 
 ## comandi superadmin
