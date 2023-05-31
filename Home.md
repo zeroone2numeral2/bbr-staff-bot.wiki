@@ -1,3 +1,5 @@
+In questa wiki vengono descritte brevemente le funzionalità per lo staff
+
 ## comandi superadmin
 ### gestione approvatori
 
